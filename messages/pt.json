@@ -1,0 +1,350 @@
+{
+  "meta": {
+    "siteName": "Triunfo Service Transporte",
+    "ogLocale": "pt_BR"
+  },
+  "nav": {
+    "inicio": "Início",
+    "sobre": "Sobre",
+    "servicos": "Serviços",
+    "frota": "Frota",
+    "seguranca": "Segurança",
+    "faq": "Perguntas Frequentes",
+    "contato": "Contato",
+    "bookNow": "Reservar Agora",
+    "menu": "Menu",
+    "close": "Fechar"
+  },
+  "common": {
+    "learnMore": "Saiba mais",
+    "phone": "Telefone",
+    "email": "E-mail",
+    "address": "Endereço",
+    "hours": "Atendimento",
+    "hoursValue": "24 horas, todos os dias",
+    "languagePt": "Português",
+    "languageEn": "English",
+    "addressValue": "Zona Sul, Rio de Janeiro — RJ, Brasil"
+  },
+  "hero": {
+    "eyebrow": "Transporte executivo no Rio de Janeiro",
+    "title": "Excelência, discrição e segurança em cada trajeto",
+    "subtitle": "A Triunfo Service Transporte oferece um serviço de locação de veículos com motorista para executivos internacionais, diplomatas, hóspedes VIP e viajantes exigentes que não abrem mão de pontualidade e privacidade.",
+    "ctaPrimary": "Solicitar Reserva",
+    "ctaSecondary": "Conheça a Frota"
+  },
+  "about": {
+    "eyebrow": "Sobre nós",
+    "title": "Tradição em receber quem exige excelência",
+    "subtitle": "A Triunfo Service Transporte nasceu da necessidade de oferecer, no Rio de Janeiro, um transporte executivo à altura dos padrões internacionais.",
+    "story": {
+      "heading": "Nossa história",
+      "paragraphs": [
+        "A Triunfo Service Transporte foi criada para atender uma lacuna clara: visitantes internacionais, diplomatas e executivos que chegavam ao Rio de Janeiro não encontravam um serviço de transporte que combinasse segurança, discrição e o padrão de excelência ao qual estavam habituados em seus países de origem.",
+        "Desde então, construímos relacionamentos de confiança com embaixadas, consulados, hotéis cinco estrelas e agências de eventos, tornando-nos a referência local em transporte executivo para hóspedes de alto padrão.",
+        "Cada motorista da nossa equipe passa por treinamento rigoroso em direção defensiva, protocolo internacional e atendimento multilíngue — porque entendemos que cada trajeto é uma extensão da reputação de quem confia em nós."
+      ]
+    },
+    "values": {
+      "heading": "O que nos guia",
+      "items": [
+        {
+          "title": "Discrição",
+          "description": "Confidencialidade em cada detalhe da viagem, do agendamento ao desembarque."
+        },
+        {
+          "title": "Segurança",
+          "description": "Veículos, rotas e motoristas selecionados com o mais alto padrão de segurança."
+        },
+        {
+          "title": "Pontualidade",
+          "description": "Compromisso inegociável com horários — porque sabemos o valor da sua agenda."
+        },
+        {
+          "title": "Excelência",
+          "description": "Atenção aos detalhes que transforma um deslocamento em uma experiência memorável."
+        }
+      ]
+    }
+  },
+  "services": {
+    "eyebrow": "Serviços",
+    "title": "Um serviço para cada momento da sua agenda",
+    "subtitle": "Da chegada ao aeroporto ao encerramento de um grande evento, cuidamos de cada detalhe do seu deslocamento.",
+    "items": [
+      {
+        "id": "airport-transfer",
+        "name": "Transfer Aeroporto",
+        "description": "Recepção personalizada nos terminais do Galeão e Santos Dumont, com monitoramento de voo em tempo real e auxílio com a bagagem."
+      },
+      {
+        "id": "corporate-events",
+        "name": "Eventos Corporativos",
+        "description": "Logística completa de transporte para congressos, convenções e eventos empresariais, coordenando múltiplos veículos com precisão."
+      },
+      {
+        "id": "weddings",
+        "name": "Casamentos",
+        "description": "Transporte elegante para noivos, padrinhos e convidados, com veículos impecáveis e atenção a cada detalhe do grande dia."
+      },
+      {
+        "id": "executive-travel",
+        "name": "Viagens Executivas",
+        "description": "Traslados intermunicipais e agendas de viagem para executivos, com conforto, pontualidade e total discrição durante todo o percurso."
+      },
+      {
+        "id": "chauffeur",
+        "name": "Transporte com Motorista",
+        "description": "Motorista profissional bilíngue à disposição por hora, diária ou trajeto único, com flexibilidade total de roteiro."
+      },
+      {
+        "id": "hotel-vip",
+        "name": "Atendimento para Hotéis e Clientes VIP",
+        "description": "Parceria com hotéis de luxo para receber hóspedes internacionais com o padrão de excelência que eles esperam."
+      }
+    ]
+  },
+  "fleet": {
+    "eyebrow": "Frota",
+    "title": "Veículos à altura de cada ocasião",
+    "subtitle": "Cada categoria da nossa frota passa por manutenção rigorosa e inspeção de segurança antes de todo trajeto.",
+    "categories": [
+      {
+        "id": "jeep-commander",
+        "name": "Jeep Commander Blindado",
+        "description": "SUV premium blindado, imponente e discreto, ideal para autoridades, diplomatas e executivos que exigem o mais alto nível de proteção nos deslocamentos pela cidade.",
+        "capacity": "Até 5 passageiros",
+        "features": ["Blindagem nível III-A", "Motorista com treinamento em segurança", "Vidros e chassi reforçados", "Confidencialidade total"]
+      },
+      {
+        "id": "corolla-cross",
+        "name": "Toyota Corolla Cross",
+        "description": "SUV moderno e elegante, equilíbrio perfeito entre conforto e sobriedade — a escolha ideal para transfers de aeroporto e deslocamentos executivos no dia a dia.",
+        "capacity": "Até 4 passageiros",
+        "features": ["Bancos em couro", "Wi-Fi a bordo", "Ar-condicionado dual zone", "Motorista bilíngue"]
+      },
+      {
+        "id": "hrv",
+        "name": "Honda HR-V",
+        "description": "SUV compacto e sofisticado, confortável para reuniões corporativas e trajetos urbanos, com acabamento premium e dirigibilidade suave.",
+        "capacity": "Até 4 passageiros",
+        "features": ["Espaço interno amplo", "Bancos em couro", "Wi-Fi a bordo", "Ideal para agenda corporativa"]
+      },
+      {
+        "id": "virtus",
+        "name": "Volkswagen Virtus",
+        "description": "Sedã executivo discreto e confortável, pensado para reuniões de negócios e traslados individuais que exigem sobriedade e pontualidade.",
+        "capacity": "Até 3 passageiros",
+        "features": ["Bancos em couro", "Porta-malas amplo", "Água e amenities de cortesia", "Motorista bilíngue"]
+      }
+    ]
+  },
+  "security": {
+    "eyebrow": "Segurança",
+    "title": "Segurança em cada detalhe da viagem",
+    "subtitle": "Da seleção do motorista à blindagem do veículo, cada camada do nosso serviço existe para que você viaje com total tranquilidade.",
+    "items": [
+      {
+        "title": "Motoristas Selecionados",
+        "description": "Processo rigoroso de seleção, verificação de antecedentes e treinamento contínuo em direção defensiva e protocolo."
+      },
+      {
+        "title": "Veículos Blindados Disponíveis",
+        "description": "Frota com opção de blindagem nível III-A para clientes que exigem um nível adicional de proteção."
+      },
+      {
+        "title": "Rastreamento em Tempo Real",
+        "description": "Monitoramento por GPS de todos os trajetos, do início ao fim, com visibilidade total sobre a viagem."
+      },
+      {
+        "title": "Confidencialidade Garantida",
+        "description": "Acordos de confidencialidade e protocolo de discrição, especialmente pensados para clientes diplomáticos e corporativos."
+      },
+      {
+        "title": "Seguro Completo",
+        "description": "Cobertura total para passageiros e veículo em todos os trajetos contratados."
+      },
+      {
+        "title": "Atendimento 24 Horas",
+        "description": "Central de atendimento disponível a qualquer hora para emergências, dúvidas ou alterações de última hora."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Perguntas Frequentes",
+    "title": "Tudo o que você precisa saber",
+    "subtitle": "Reunimos as dúvidas mais comuns sobre nossos serviços de transporte executivo.",
+    "items": [
+      {
+        "question": "Como faço para reservar um veículo?",
+        "answer": "Você pode reservar diretamente pelo nosso formulário de contato, informando data, horário, local de retirada e tipo de veículo desejado. Nossa equipe confirma a disponibilidade em até algumas horas."
+      },
+      {
+        "question": "Quais documentos preciso apresentar?",
+        "answer": "Para viajantes internacionais, basta apresentar passaporte ou documento de identidade válido no momento do embarque. Não é necessário CNH, pois todos os nossos serviços incluem motorista."
+      },
+      {
+        "question": "O motorista está incluído no valor?",
+        "answer": "Sim. Todos os nossos pacotes incluem motorista profissional bilíngue, exceto quando o cliente solicita expressamente o veículo sem motorista."
+      },
+      {
+        "question": "Qual é a política de cancelamento?",
+        "answer": "Cancelamentos feitos com mais de 24 horas de antecedência não geram custo. Cancelamentos com menos de 24 horas podem estar sujeitos a uma taxa, informada no momento da confirmação da reserva."
+      },
+      {
+        "question": "Quais formas de pagamento são aceitas?",
+        "answer": "Aceitamos cartões de crédito internacionais, transferência bancária e faturamento corporativo mediante contrato para clientes recorrentes, como embaixadas e empresas."
+      },
+      {
+        "question": "Como funciona a recepção no aeroporto?",
+        "answer": "Nosso motorista acompanha o status do seu voo em tempo real e aguarda no desembarque com placa de identificação, auxiliando com a bagagem até o veículo."
+      },
+      {
+        "question": "Vocês atendem toda a cidade do Rio de Janeiro?",
+        "answer": "Sim, atendemos toda a Grande Rio de Janeiro, incluindo Zona Sul, Barra da Tijuca, Centro e região metropolitana, além de traslados para cidades vizinhas sob consulta."
+      },
+      {
+        "question": "Os motoristas falam outros idiomas?",
+        "answer": "Sim, nossa equipe é preparada para atender em português, inglês e espanhol, garantindo comunicação clara com hóspedes internacionais."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contato",
+    "title": "Solicite seu transporte executivo",
+    "subtitle": "Preencha os dados abaixo e nossa equipe entrará em contato para confirmar todos os detalhes da sua viagem.",
+    "form": {
+      "nameLabel": "Nome completo",
+      "namePlaceholder": "Como podemos chamá-lo(a)?",
+      "phoneLabel": "Telefone / WhatsApp",
+      "phonePlaceholder": "+55 21 90000-0000",
+      "vehicleLabel": "Veículo de interesse",
+      "vehiclePlaceholder": "Selecione um veículo",
+      "vehicleOptions": {
+        "jeep-commander": "Jeep Commander Blindado",
+        "corolla-cross": "Toyota Corolla Cross",
+        "hrv": "Honda HR-V",
+        "virtus": "Volkswagen Virtus",
+        "not-sure": "Ainda não sei / preciso de recomendação"
+      },
+      "dateLabel": "Data",
+      "timeLabel": "Horário",
+      "pickupLabel": "Local de retirada",
+      "pickupPlaceholder": "Ex.: Aeroporto do Galeão, Hotel Copacabana Palace",
+      "messageLabel": "Detalhes adicionais",
+      "messagePlaceholder": "Número de passageiros, bagagem, necessidades especiais...",
+      "submit": "Enviar Solicitação",
+      "successTitle": "Quase lá!",
+      "successMessage": "Abrimos o WhatsApp com os dados da sua solicitação preenchidos. É só enviar a mensagem para falar com nossa equipe.",
+      "successCta": "Enviar nova solicitação"
+    },
+    "validation": {
+      "nameRequired": "Informe seu nome completo.",
+      "nameMin": "O nome deve ter pelo menos 2 caracteres.",
+      "phoneRequired": "Informe um telefone de contato.",
+      "phoneInvalid": "Informe um telefone válido.",
+      "vehicleRequired": "Selecione um veículo.",
+      "dateRequired": "Selecione a data do serviço.",
+      "timeRequired": "Selecione o horário do serviço.",
+      "pickupRequired": "Informe o local de retirada.",
+      "messageMax": "A mensagem pode ter no máximo 500 caracteres."
+    },
+    "whatsapp": {
+      "defaultMessage": "Olá, gostaria de solicitar um orçamento para transporte executivo com a Triunfo Service Transporte.",
+      "formIntro": "Olá, gostaria de solicitar um orçamento.",
+      "notProvided": "Não informado"
+    },
+    "sidebar": {
+      "heading": "Prefere falar diretamente conosco?",
+      "note": "Nossa central está disponível 24 horas por dia no WhatsApp para reservas urgentes ou dúvidas sobre o serviço."
+    }
+  },
+  "footer": {
+    "description": "Transporte executivo com motorista no Rio de Janeiro. Discrição, segurança e excelência para executivos, diplomatas e hóspedes internacionais.",
+    "columns": {
+      "company": "Empresa",
+      "services": "Serviços",
+      "legal": "Legal",
+      "contact": "Contato"
+    },
+    "rights": "© {year} Triunfo Service Transporte. Todos os direitos reservados."
+  },
+  "legal": {
+    "privacy": {
+      "title": "Política de Privacidade",
+      "updated": "Última atualização: 3 de julho de 2026",
+      "intro": "A Triunfo Service Transporte respeita a privacidade de seus clientes e visitantes. Esta política descreve como coletamos, usamos e protegemos suas informações pessoais.",
+      "sections": [
+        {
+          "heading": "1. Informações que coletamos",
+          "body": "Coletamos informações fornecidas voluntariamente por você em nossos formulários de reserva e contato, como nome, e-mail, telefone e detalhes da viagem, além de dados de navegação coletados automaticamente para melhorar a experiência no site."
+        },
+        {
+          "heading": "2. Como usamos suas informações",
+          "body": "Utilizamos seus dados exclusivamente para processar solicitações de reserva, responder a contatos, cumprir obrigações legais e aprimorar a qualidade dos nossos serviços."
+        },
+        {
+          "heading": "3. Compartilhamento de dados",
+          "body": "Não vendemos nem compartilhamos seus dados pessoais com terceiros para fins comerciais. Informações podem ser compartilhadas apenas quando exigido por lei ou necessário para a prestação do serviço contratado."
+        },
+        {
+          "heading": "4. Segurança das informações",
+          "body": "Adotamos medidas técnicas e organizacionais razoáveis para proteger seus dados contra acesso não autorizado, perda ou alteração."
+        },
+        {
+          "heading": "5. Seus direitos",
+          "body": "Você pode solicitar, a qualquer momento, acesso, correção ou exclusão dos seus dados pessoais entrando em contato através dos canais informados neste site."
+        },
+        {
+          "heading": "6. Alterações a esta política",
+          "body": "Esta política pode ser atualizada periodicamente. Recomendamos a revisão ocasional desta página para se manter informado sobre eventuais mudanças."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Termos de Uso",
+      "updated": "Última atualização: 3 de julho de 2026",
+      "intro": "Ao utilizar os serviços da Triunfo Service Transporte, você concorda com os termos e condições descritos abaixo.",
+      "sections": [
+        {
+          "heading": "1. Sobre os serviços",
+          "body": "A Triunfo Service Transporte presta serviços de transporte executivo com motorista no Rio de Janeiro e região, mediante reserva prévia e disponibilidade de frota."
+        },
+        {
+          "heading": "2. Reservas e confirmação",
+          "body": "Toda reserva está sujeita à confirmação por nossa equipe. Informações incorretas ou incompletas podem atrasar ou impedir a confirmação do serviço."
+        },
+        {
+          "heading": "3. Cancelamentos e alterações",
+          "body": "Cancelamentos e alterações devem seguir a política informada no momento da confirmação da reserva, podendo estar sujeitos a taxas conforme antecedência do aviso."
+        },
+        {
+          "heading": "4. Responsabilidades do cliente",
+          "body": "O cliente é responsável por fornecer informações precisas sobre o trajeto e por seguir as orientações de segurança durante o transporte."
+        },
+        {
+          "heading": "5. Limitação de responsabilidade",
+          "body": "A Triunfo Service Transporte não se responsabiliza por atrasos decorrentes de fatores fora de seu controle, como condições climáticas, trânsito excepcional ou determinações de autoridades."
+        },
+        {
+          "heading": "6. Alterações destes termos",
+          "body": "Reservamo-nos o direito de atualizar estes termos periodicamente. O uso continuado dos nossos serviços após alterações implica aceitação dos novos termos."
+        }
+      ]
+    }
+  },
+  "seo": {
+    "home": {
+      "title": "Triunfo Service Transporte | Transporte Executivo Blindado no Rio de Janeiro",
+      "description": "Locação de veículos executivos e blindados com motorista no Rio de Janeiro. Frota premium, segurança de ponta a ponta e atendimento 24 horas para executivos, diplomatas e hóspedes internacionais."
+    },
+    "privacy": {
+      "title": "Política de Privacidade | Triunfo Service Transporte",
+      "description": "Saiba como a Triunfo Service Transporte coleta, utiliza e protege as informações pessoais de seus clientes e visitantes."
+    },
+    "terms": {
+      "title": "Termos de Uso | Triunfo Service Transporte",
+      "description": "Consulte os termos e condições que regem a utilização dos serviços de transporte executivo da Triunfo Service Transporte."
+    }
+  }
+}

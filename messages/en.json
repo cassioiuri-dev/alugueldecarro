@@ -1,0 +1,350 @@
+{
+  "meta": {
+    "siteName": "Triunfo Service Transporte",
+    "ogLocale": "en_US"
+  },
+  "nav": {
+    "inicio": "Home",
+    "sobre": "About",
+    "servicos": "Services",
+    "frota": "Fleet",
+    "seguranca": "Security",
+    "faq": "FAQ",
+    "contato": "Contact",
+    "bookNow": "Book Now",
+    "menu": "Menu",
+    "close": "Close"
+  },
+  "common": {
+    "learnMore": "Learn more",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "hours": "Availability",
+    "hoursValue": "24 hours, every day",
+    "languagePt": "Português",
+    "languageEn": "English",
+    "addressValue": "Zona Sul, Rio de Janeiro — Brazil"
+  },
+  "hero": {
+    "eyebrow": "Executive transportation in Rio de Janeiro",
+    "title": "Excellence, discretion, and security on every journey",
+    "subtitle": "Triunfo Service Transporte provides chauffeured car service for international executives, diplomats, VIP guests, and discerning travelers who expect nothing less than absolute punctuality and privacy.",
+    "ctaPrimary": "Request a Reservation",
+    "ctaSecondary": "Explore the Fleet"
+  },
+  "about": {
+    "eyebrow": "About us",
+    "title": "A tradition of hosting those who expect excellence",
+    "subtitle": "Triunfo Service Transporte was founded to bring an internationally minded standard of executive transportation to Rio de Janeiro.",
+    "story": {
+      "heading": "Our story",
+      "paragraphs": [
+        "Triunfo Service Transporte was created to close a clear gap: international visitors, diplomats, and executives arriving in Rio de Janeiro could not find a transportation service that combined the security, discretion, and standard of excellence they were accustomed to at home.",
+        "Since then, we have built lasting relationships of trust with embassies, consulates, five-star hotels, and event agencies, establishing ourselves as the local reference for executive transportation for high-profile guests.",
+        "Every chauffeur on our team completes rigorous training in defensive driving, international protocol, and multilingual guest service — because we understand that every journey is an extension of the reputation of those who trust us."
+      ]
+    },
+    "values": {
+      "heading": "What guides us",
+      "items": [
+        {
+          "title": "Discretion",
+          "description": "Confidentiality in every detail of the journey, from booking to drop-off."
+        },
+        {
+          "title": "Security",
+          "description": "Vehicles, routes, and chauffeurs selected to the highest safety standard."
+        },
+        {
+          "title": "Punctuality",
+          "description": "An unwavering commitment to schedules — because we understand the value of your time."
+        },
+        {
+          "title": "Excellence",
+          "description": "Attention to detail that turns a simple transfer into a memorable experience."
+        }
+      ]
+    }
+  },
+  "services": {
+    "eyebrow": "Services",
+    "title": "A service for every moment of your schedule",
+    "subtitle": "From your arrival at the airport to the close of a major event, we handle every detail of your ground transportation.",
+    "items": [
+      {
+        "id": "airport-transfer",
+        "name": "Airport Transfer",
+        "description": "Personalized meet-and-greet at Galeão and Santos Dumont airports, with real-time flight tracking and luggage assistance."
+      },
+      {
+        "id": "corporate-events",
+        "name": "Corporate Events",
+        "description": "End-to-end transportation logistics for conferences, conventions, and corporate events, coordinating multiple vehicles with precision."
+      },
+      {
+        "id": "weddings",
+        "name": "Weddings",
+        "description": "Elegant transportation for couples, wedding parties, and guests, with immaculate vehicles and attention to every detail of the big day."
+      },
+      {
+        "id": "executive-travel",
+        "name": "Executive Travel",
+        "description": "Intercity transfers and travel itineraries for executives, with comfort, punctuality, and complete discretion throughout the journey."
+      },
+      {
+        "id": "chauffeur",
+        "name": "Chauffeured Transportation",
+        "description": "A professional, bilingual chauffeur at your disposal by the hour, by the day, or for a single trip, with full itinerary flexibility."
+      },
+      {
+        "id": "hotel-vip",
+        "name": "Hotel & VIP Guest Service",
+        "description": "A trusted partner to luxury hotels, welcoming international guests with the standard of excellence they expect."
+      }
+    ]
+  },
+  "fleet": {
+    "eyebrow": "Fleet",
+    "title": "Vehicles equal to every occasion",
+    "subtitle": "Every category in our fleet undergoes rigorous maintenance and a safety inspection ahead of each trip.",
+    "categories": [
+      {
+        "id": "jeep-commander",
+        "name": "Jeep Commander Armored",
+        "description": "A premium armored SUV, commanding yet discreet — the choice of officials, diplomats, and executives who require the highest level of protection while moving through the city.",
+        "capacity": "Up to 5 passengers",
+        "features": ["Level III-A armor", "Security-trained chauffeur", "Reinforced glass and chassis", "Full confidentiality"]
+      },
+      {
+        "id": "corolla-cross",
+        "name": "Toyota Corolla Cross",
+        "description": "A modern, elegant SUV that strikes the perfect balance between comfort and understatement — ideal for airport transfers and day-to-day executive travel.",
+        "capacity": "Up to 4 passengers",
+        "features": ["Leather seating", "Onboard Wi-Fi", "Dual-zone air conditioning", "Bilingual chauffeur"]
+      },
+      {
+        "id": "hrv",
+        "name": "Honda HR-V",
+        "description": "A compact, sophisticated SUV, comfortable for corporate meetings and city travel, with premium finishing and a smooth ride.",
+        "capacity": "Up to 4 passengers",
+        "features": ["Generous interior space", "Leather seating", "Onboard Wi-Fi", "Ideal for corporate schedules"]
+      },
+      {
+        "id": "virtus",
+        "name": "Volkswagen Virtus",
+        "description": "A discreet, comfortable executive sedan, designed for business meetings and individual transfers that call for sobriety and punctuality.",
+        "capacity": "Up to 3 passengers",
+        "features": ["Leather seating", "Generous trunk space", "Complimentary water and amenities", "Bilingual chauffeur"]
+      }
+    ]
+  },
+  "security": {
+    "eyebrow": "Security",
+    "title": "Security in every detail of the journey",
+    "subtitle": "From driver selection to vehicle armor, every layer of our service exists so you can travel with complete peace of mind.",
+    "items": [
+      {
+        "title": "Carefully Selected Chauffeurs",
+        "description": "A rigorous selection process, background checks, and ongoing training in defensive driving and protocol."
+      },
+      {
+        "title": "Armored Vehicles Available",
+        "description": "A fleet with Level III-A armor options for clients who require an additional layer of protection."
+      },
+      {
+        "title": "Real-Time Tracking",
+        "description": "GPS monitoring of every trip from start to finish, with full visibility into the journey."
+      },
+      {
+        "title": "Guaranteed Confidentiality",
+        "description": "Confidentiality agreements and discretion protocols, purpose-built for diplomatic and corporate clients."
+      },
+      {
+        "title": "Full Insurance Coverage",
+        "description": "Complete coverage for passengers and vehicle on every trip booked."
+      },
+      {
+        "title": "24-Hour Support",
+        "description": "A concierge line available around the clock for emergencies, questions, or last-minute changes."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Everything you need to know",
+    "subtitle": "We've gathered the most common questions about our executive transportation services.",
+    "items": [
+      {
+        "question": "How do I book a vehicle?",
+        "answer": "You can book directly through our contact form by providing the date, time, pickup location, and vehicle you need. Our team confirms availability within a few hours."
+      },
+      {
+        "question": "What documents do I need to provide?",
+        "answer": "International travelers simply need to present a valid passport or ID at pickup. A driver's license is not required, as every service includes a professional chauffeur."
+      },
+      {
+        "question": "Is a chauffeur included in the price?",
+        "answer": "Yes. All of our packages include a professional, bilingual chauffeur, unless a client specifically requests a self-drive vehicle."
+      },
+      {
+        "question": "What is your cancellation policy?",
+        "answer": "Cancellations made more than 24 hours in advance incur no charge. Cancellations within 24 hours may be subject to a fee, which is disclosed at the time your reservation is confirmed."
+      },
+      {
+        "question": "What payment methods do you accept?",
+        "answer": "We accept international credit cards, bank transfers, and corporate invoicing under contract for recurring clients such as embassies and companies."
+      },
+      {
+        "question": "How does airport pickup work?",
+        "answer": "Our chauffeur tracks your flight status in real time and waits at arrivals with a name sign, assisting with your luggage to the vehicle."
+      },
+      {
+        "question": "Do you cover the entire city of Rio de Janeiro?",
+        "answer": "Yes, we serve all of Greater Rio de Janeiro, including Zona Sul, Barra da Tijuca, Downtown, and the metropolitan area, with transfers to neighboring cities available upon request."
+      },
+      {
+        "question": "Do your chauffeurs speak other languages?",
+        "answer": "Yes, our team is prepared to assist in Portuguese, English, and Spanish, ensuring clear communication with international guests."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Request your executive transportation",
+    "subtitle": "Fill in the details below and our team will reach out to confirm every detail of your journey.",
+    "form": {
+      "nameLabel": "Full name",
+      "namePlaceholder": "What should we call you?",
+      "phoneLabel": "Phone / WhatsApp",
+      "phonePlaceholder": "+1 555 000 0000",
+      "vehicleLabel": "Vehicle of interest",
+      "vehiclePlaceholder": "Select a vehicle",
+      "vehicleOptions": {
+        "jeep-commander": "Jeep Commander Armored",
+        "corolla-cross": "Toyota Corolla Cross",
+        "hrv": "Honda HR-V",
+        "virtus": "Volkswagen Virtus",
+        "not-sure": "Not sure yet / need a recommendation"
+      },
+      "dateLabel": "Date",
+      "timeLabel": "Time",
+      "pickupLabel": "Pickup location",
+      "pickupPlaceholder": "e.g. Galeão Airport, Copacabana Palace Hotel",
+      "messageLabel": "Additional details",
+      "messagePlaceholder": "Number of passengers, luggage, special requirements...",
+      "submit": "Send Request",
+      "successTitle": "Almost there!",
+      "successMessage": "We've opened WhatsApp with your request details filled in. Just hit send to reach our team.",
+      "successCta": "Send another request"
+    },
+    "validation": {
+      "nameRequired": "Please enter your full name.",
+      "nameMin": "Name must be at least 2 characters.",
+      "phoneRequired": "Please enter a contact phone number.",
+      "phoneInvalid": "Please enter a valid phone number.",
+      "vehicleRequired": "Please select a vehicle.",
+      "dateRequired": "Please select a service date.",
+      "timeRequired": "Please select a service time.",
+      "pickupRequired": "Please enter the pickup location.",
+      "messageMax": "Message must be 500 characters or fewer."
+    },
+    "whatsapp": {
+      "defaultMessage": "Hello, I would like to request a quote for executive transportation with Triunfo Service Transporte.",
+      "formIntro": "Hello, I would like to request a quote.",
+      "notProvided": "Not provided"
+    },
+    "sidebar": {
+      "heading": "Prefer to speak with us directly?",
+      "note": "Our concierge line is available 24 hours a day on WhatsApp for urgent bookings or questions about the service."
+    }
+  },
+  "footer": {
+    "description": "Chauffeured executive transportation in Rio de Janeiro. Discretion, security, and excellence for executives, diplomats, and international guests.",
+    "columns": {
+      "company": "Company",
+      "services": "Services",
+      "legal": "Legal",
+      "contact": "Contact"
+    },
+    "rights": "© {year} Triunfo Service Transporte. All rights reserved."
+  },
+  "legal": {
+    "privacy": {
+      "title": "Privacy Policy",
+      "updated": "Last updated: July 3, 2026",
+      "intro": "Triunfo Service Transporte respects the privacy of its clients and visitors. This policy describes how we collect, use, and protect your personal information.",
+      "sections": [
+        {
+          "heading": "1. Information we collect",
+          "body": "We collect information you voluntarily provide through our reservation and contact forms, such as your name, email, phone number, and trip details, as well as browsing data collected automatically to improve the experience on this site."
+        },
+        {
+          "heading": "2. How we use your information",
+          "body": "We use your data solely to process reservation requests, respond to inquiries, meet legal obligations, and improve the quality of our services."
+        },
+        {
+          "heading": "3. Data sharing",
+          "body": "We do not sell or share your personal data with third parties for commercial purposes. Information may only be shared when required by law or necessary to deliver the service you requested."
+        },
+        {
+          "heading": "4. Information security",
+          "body": "We adopt reasonable technical and organizational measures to protect your data against unauthorized access, loss, or alteration."
+        },
+        {
+          "heading": "5. Your rights",
+          "body": "You may request access to, correction of, or deletion of your personal data at any time by contacting us through the channels listed on this site."
+        },
+        {
+          "heading": "6. Changes to this policy",
+          "body": "This policy may be updated periodically. We recommend reviewing this page occasionally to stay informed of any changes."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms of Use",
+      "updated": "Last updated: July 3, 2026",
+      "intro": "By using the services of Triunfo Service Transporte, you agree to the terms and conditions described below.",
+      "sections": [
+        {
+          "heading": "1. About the service",
+          "body": "Triunfo Service Transporte provides chauffeured executive transportation in Rio de Janeiro and the surrounding region, subject to advance reservation and fleet availability."
+        },
+        {
+          "heading": "2. Reservations and confirmation",
+          "body": "Every reservation is subject to confirmation by our team. Incorrect or incomplete information may delay or prevent confirmation of the service."
+        },
+        {
+          "heading": "3. Cancellations and changes",
+          "body": "Cancellations and changes must follow the policy disclosed at the time your reservation is confirmed, and may be subject to fees depending on how much notice is given."
+        },
+        {
+          "heading": "4. Client responsibilities",
+          "body": "The client is responsible for providing accurate trip information and for following safety guidance during transportation."
+        },
+        {
+          "heading": "5. Limitation of liability",
+          "body": "Triunfo Service Transporte is not liable for delays caused by factors beyond its control, such as weather conditions, exceptional traffic, or actions of public authorities."
+        },
+        {
+          "heading": "6. Changes to these terms",
+          "body": "We reserve the right to update these terms periodically. Continued use of our services after changes constitutes acceptance of the new terms."
+        }
+      ]
+    }
+  },
+  "seo": {
+    "home": {
+      "title": "Triunfo Service Transporte | Executive & Armored Transportation in Rio de Janeiro",
+      "description": "Chauffeured executive and armored vehicle rental in Rio de Janeiro. Premium fleet, end-to-end security, and 24-hour service for executives, diplomats, and international guests."
+    },
+    "privacy": {
+      "title": "Privacy Policy | Triunfo Service Transporte",
+      "description": "Learn how Triunfo Service Transporte collects, uses, and protects the personal information of its clients and visitors."
+    },
+    "terms": {
+      "title": "Terms of Use | Triunfo Service Transporte",
+      "description": "Review the terms and conditions governing the use of Triunfo Service Transporte's executive transportation services."
+    }
+  }
+}
